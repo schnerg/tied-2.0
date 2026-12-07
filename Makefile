@@ -1,2 +1,10 @@
+exec = test.out
+sources = $(wildcard src/*.c)
+flags = -g3 -Wall -Wextra
+cc = gcc
+
 make:
-	gcc src/main.c -o test.out
+	$(cc) $(flags) $(sources) -o $(exec)
+
+clean:
+	rm *.out

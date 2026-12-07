@@ -1,7 +1,9 @@
-#include <stdio.h>
+#include "include/main.h"
+#include <strings.h>
 
-int main()
+
+
+i32 main()
 {
-	printf( "Hello, World! :D\n" );
 	return 0;
 }
