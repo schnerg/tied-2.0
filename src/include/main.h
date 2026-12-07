@@ -3,5 +3,6 @@
 
 #include "global.h"
 #include "strings.h"
+#include "fileio.h"
 
 #endif
