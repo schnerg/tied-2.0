@@ -14,6 +14,7 @@ FileData * read_file( char * file_path )
 	{
 		FileData * file = calloc( 1, sizeof( FileData ) );
 		file->lines = new_vector();
+		vector_push( file->lines,  new_string("") );
 		file->fd = -1;
 		file->file_path = NULL;
 		return file;
@@ -44,5 +45,4 @@ FileData * read_file( char * file_path )
 	file_data->file_path = strdup( file_path );
 	return file_data;
 }
-
 
